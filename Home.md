@@ -36,13 +36,13 @@ _________________
 
 ## Project Structure
 
-> Algorithms: Contains the search algorithms.
-> data: Contains the CSV dataset.
-> src: Contains the Flask application and data loader.
-> templates: Contains the HTML template.
-> static: Contains the CSS file.
-> tests: Contains individual test cases and overall performance test.
-> README.md
+1- Algorithms: Contains the search algorithms.
+2- data: Contains the CSV dataset.
+3- src: Contains the Flask application and data loader.
+4- templates: Contains the HTML template.
+5- static: Contains the CSS file.
+6- tests: Contains individual test cases and overall performance test.
+7- README.md
 
 _________________ 
 
