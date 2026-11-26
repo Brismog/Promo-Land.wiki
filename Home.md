@@ -28,9 +28,9 @@ _________________
 
 ## Main Features
 
->> Search for brand name
->> Choose between three search algorithms 
->> Display matching offers 
+- Search for brand name
+- Choose between three search algorithms 
+- Display matching offers 
 
 _________________ 
 
